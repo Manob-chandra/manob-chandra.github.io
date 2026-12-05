@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manob Chandra Chanda | Academic Portfolio</title>
+  <meta name="description" content="Academic portfolio of Manob Chandra Chanda, B.Sc. graduate in ICE from PUST (3rd Position, CGPA 3.80/4.00), Research Assistant, AI Researcher in Medical Image Analysis, Multimodal AI & Precision Agriculture, and Sakura Science Exchange Fellow (University of Yamanashi, Japan)." />
+  <meta property="og:title" content="Manob Chandra Chanda | Academic Portfolio" />
+  <meta property="og:description" content="AI & Deep Learning Researcher • Dept. of ICE, PUST • Sakura Science Exchange Program Fellow (University of Yamanashi, Japan)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/ProfileP.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230d3b66'/%3E%3Cstop offset='1' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' font-weight='700' fill='%23fff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ================= STICKY HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap bar">
+      <a class="brand" href="#top">
+        <span class="brand-av">
+          <img src="assets/images/ProfileP.png" alt="Manob Chandra Chanda" />
+        </span>
+        <span class="brand-txt">
+          <span class="brand-name">Manob Chandra Chanda</span>
+          <span class="brand-sub">AI Researcher • Dept. of ICE, PUST</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#about-me" data-sec="about-me">Hi, This is Manob</a>
+        <a href="#japan-exchange" data-sec="japan-exchange" class="nav-highlight">
+          <i class="fa-solid fa-torii-gate" style="margin-right:4px;font-size:.68rem"></i>Japan Exchange
+        </a>
+        <a href="#education" data-sec="education">Education</a>
+        <a href="#experience" data-sec="experience">Experience</a>
+        <a href="#skills" data-sec="skills">Skills</a>
+        <a href="#publications" data-sec="publications">Publications</a>
+
+        <div class="nav-more-wrap">
+          <button type="button" class="nav-more-btn" id="navMoreBtn" aria-expanded="false" aria-haspopup="true">
+            <span id="navMoreLabel">More</span> <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="nav-more" id="navMoreMenu" hidden>
+            <a href="#research-focus" data-sec="research-focus" data-label="Updates">Recent Updates</a>
+            <a href="#extracurricular" data-sec="extracurricular" data-label="Activities">Activities</a>
+            <a href="#awards" data-sec="awards" data-label="Certificates">Certificates &amp; Awards</a>
+            <a href="#gallery" data-sec="gallery" data-label="Gallery">Gallery</a>
+            <a href="#references" data-sec="references" data-label="References">References</a>
+            <a href="#contact" data-sec="contact" data-label="Contact">Contact</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <i class="fa-solid fa-moon i-moon"></i>
+          <i class="fa-solid fa-sun i-sun"></i>
+        </button>
+        <button type="button" class="icon-btn menu-btn" id="menuOpen" aria-label="Open navigation menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Drawer -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+  <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <button type="button" class="drawer-close" id="menuClose" aria-label="Close navigation menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <a href="#about-me" data-sec="about-me"><i class="fa-solid fa-user"></i> Hi, This is Manob</a>
+    <a href="#japan-exchange" data-sec="japan-exchange"><i class="fa-solid fa-torii-gate"></i> Japan Exchange (Sakura Science)</a>
+    <a href="#education" data-sec="education"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+    <a href="#experience" data-sec="experience"><i class="fa-solid fa-flask"></i> Research Experience</a>
+    <a href="#skills" data-sec="skills"><i class="fa-solid fa-microchip"></i> Technical Skills</a>
+    <a href="#publications" data-sec="publications"><i class="fa-solid fa-book-open"></i> Publications (10)</a>
+    <a href="#research-focus" data-sec="research-focus"><i class="fa-solid fa-bolt"></i> Recent Updates</a>
+    <a href="#extracurricular" data-sec="extracurricular"><i class="fa-solid fa-people-group"></i> Activities</a>
+    <a href="#awards" data-sec="awards"><i class="fa-solid fa-award"></i> Certificates &amp; Awards</a>
+    <a href="#gallery" data-sec="gallery"><i class="fa-solid fa-images"></i> Photo Gallery</a>
+    <a href="#references" data-sec="references"><i class="fa-solid fa-user-tie"></i> References</a>
+    <a href="#contact" data-sec="contact"><i class="fa-solid fa-envelope"></i> Contact Me</a>
+  </aside>
+
+  <!-- ================= MAIN TWO-COLUMN SHELL ================= -->
+  <main id="main" class="two-col">
+
+    <!-- LEFT STICKY SIDEBAR PROFILE CARD -->
+    <aside class="side-col stick" id="top" aria-label="Profile sidebar">
+      <section class="hero">
+        <div class="hero-grid">
+          <div class="hero-av">
+            <img src="assets/images/ProfileP.png" alt="Manob Chandra Chanda" />
+          </div>
+
+          <div class="hero-main">
+            <div class="chips">
+              <span class="pill"><span class="dot"></span> Prospective M.Sc. / MEXT</span>
+              <span class="pill"><i class="fa-solid fa-circle-check"></i> B.Sc. Graduate (ICE, PUST)</span>
+              <span class="pill pill-sakura"><i class="fa-solid fa-torii-gate"></i> Sakura Science Fellow • Japan</span>
+            </div>
+
+            <h1>Manob Chandra Chanda</h1>
+            <p class="hero-pos">Research Assistant at Dept. of ICE, PUST • AI for Medical Imaging, Multimodal AI &amp; Precision Agriculture</p>
+
+            <div class="hero-meta">
+              <div class="hero-addr">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Dept. of ICE, Pabna University of Science and Technology, Pabna, Bangladesh</span>
+              </div>
+              <a class="hero-addr" href="mailto:chandramanob442@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <span>chandramanob442@gmail.com</span>
+              </a>
+              <a class="hero-addr" href="mailto:manob.210624@s.pust.ac.bd">
+                <i class="fa-solid fa-building-columns"></i>
+                <span>manob.210624@s.pust.ac.bd</span>
+              </a>
+              <a class="hero-addr" href="tel:+8801936947007">
+                <i class="fa-solid fa-phone"></i>
+                <span>+880 1936 947007</span>
+              </a>
+            </div>
+
+            <div class="socials" aria-label="Academic and social profiles">
+              <a class="soc" href="mailto:chandramanob442@gmail.com" title="Email">
+                <i class="fa-solid fa-envelope"></i> Email
+              </a>
+              <a class="soc" href="https://scholar.google.com/citations?hl=en&user=bdTOAfEAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar">
+                <i class="fa-solid fa-graduation-cap"></i> Google Scholar
+              </a>
+              <a class="soc" href="https://www.linkedin.com/in/manob-chandra-b07309276/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+              </a>
+              <a class="soc" href="https://github.com/manob-chandra" target="_blank" rel="noopener noreferrer" title="GitHub">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+              <a class="soc" href="https://www.facebook.com/manob.chanda.2025" target="_blank" rel="noopener noreferrer" title="Facebook">
+                <i class="fa-brands fa-facebook"></i> Facebook
+              </a>
+            </div>
+
+            <div class="hero-cta-row">
+              <a class="hero-btn primary" href="#japan-exchange">
+                <i class="fa-solid fa-plane-departure"></i> Japan Exchange
+              </a>
+              <a class="hero-btn" href="#publications">
+                <i class="fa-solid fa-file-lines"></i> 10 Publications
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <!-- RIGHT MAIN CONTENT COLUMN -->
+    <div class="main-col">
+
+      <!-- SECTION 1: ABOUT ME -->
+      <section class="sec alt" id="about-me" data-acc="blue">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-user-graduate"></i></span>
+              <div>
+                <div class="sec-eyebrow">Profile Overview</div>
+                <h2>Hi, This is Manob</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="am-desc">
+              <p>
+                I am <strong>Manob Chandra Chanda</strong>, a B.Sc. graduate in <strong>Information and Communication Engineering (ICE)</strong> from Pabna University of Science and Technology (PUST), Bangladesh. I graduated with a <strong>CGPA of 3.80 / 4.00</strong>, securing <strong>3rd Position</strong> in my batch, earning selection for the <strong>Dean's Award</strong>, and achieving <strong>2.50 / 3.00</strong> on the MEXT Scale. I also worked as a PUST certified <strong>Research Assistant</strong> under Dr. Md. Sarwar Hosain.
+              </p>
+              <p>
+                My research focuses on <strong>Artificial Intelligence and Deep Learning</strong> for <strong>Medical Image Analysis</strong>, <strong>Multimodal Affective Computing</strong>, <strong>Precision Agriculture</strong>, and <strong>Media Forensics</strong>. I have authored and coauthored <strong>9 international conference manuscripts</strong> (IEEE ICCIT, IEEE COMPAS, IEEE PECCII, and 6th EESP in Kobe, Japan) alongside <strong>1 journal manuscript</strong> ready for submission to <em>IEEE Access</em>, and curated an original Bengali audio and visual dataset of 170 university students for depression screening.
+              </p>
+              <p>
+                In October and November 2025, I represented PUST at the <strong>Sakura Science Exchange Program</strong> at the <strong>University of Yamanashi, Japan</strong>, an intensive international research experience whose Ideathon pitch directly evolved into a published, Scopus indexed IEEE conference paper. I am currently preparing for graduate research (<strong>M.Sc. in CSE / Prospective MEXT 2027</strong>) to build reliable, real world AI systems.
+              </p>
+            </div>
+
+            <div class="am-interests">
+              <div class="am-interests-label">Research Interests &amp; Focus Areas</div>
+              <div class="chipwrap">
+                <span class="kchip"><i class="fa-solid fa-brain"></i> Artificial Intelligence</span>
+                <span class="kchip"><i class="fa-solid fa-layer-group"></i> Machine &amp; Deep Learning</span>
+                <span class="kchip"><i class="fa-solid fa-stethoscope"></i> Medical Image Analysis</span>
+                <span class="kchip"><i class="fa-solid fa-eye"></i> Computer Vision</span>
+                <span class="kchip"><i class="fa-solid fa-wave-square"></i> Multimodal AI (EEG / Audio / Vision)</span>
+                <span class="kchip"><i class="fa-solid fa-seedling"></i> AI for Precision Agriculture</span>
+                <span class="kchip"><i class="fa-solid fa-shield-halved"></i> Media Forensics &amp; Deepfake Detection</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: FEATURED SPOTLIGHT — JAPAN EXCHANGE PROGRAM -->
+      <section class="sec bg-sakura" id="japan-exchange" data-acc="rose">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-torii-gate"></i></span>
+              <div>
+                <div class="sec-eyebrow">Featured International Academic Experience • Japan</div>
+                <h2>Sakura Science Exchange Program</h2>
+              </div>
+            </div>
+            <div class="sec-tools">
+              <span class="chip"><i class="fa-solid fa-calendar-days"></i> 26 Oct to 1 Nov 2025</span>
+              <span class="chip line"><i class="fa-solid fa-location-dot"></i> Yamanashi &amp; Tokyo, Japan</span>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <!-- Hero Spotlight Row -->
+            <div class="japan-hero">
+              <div class="japan-media">
+                <div class="japan-main-photo" id="japanSpotlightMain" role="button" tabindex="0" aria-label="View full photo">
+                  <img id="japanMainImg" src="assets/images/sakura_official_group.jpg" alt="Official Sakura Science Exchange Program group at the University of Yamanashi, Japan" />
+                  <span class="japan-photo-badge" id="japanMainCaption">
+                    <i class="fa-solid fa-expand"></i> Official Group • University of Yamanashi, Japan
+                  </span>
+                </div>
+                <div class="japan-thumbs" role="group" aria-label="Featured Japan photos">
+                  <button type="button" class="japan-thumb active" data-src="assets/images/sakura_official_group.jpg" data-cap="Official Group • University of Yamanashi, Japan" aria-label="Show official Yamanashi group photo">
+                    <img src="assets/images/sakura_official_group.jpg" alt="Official Yamanashi group" />
+                  </button>
+                  <button type="button" class="japan-thumb" data-src="assets/images/sakura_PUST_team.jpg" data-cap="PUST Delegation • Sakura Science Exchange Program" aria-label="Show PUST team photo">
+                    <img src="assets/images/sakura_PUST_team.jpg" alt="PUST team at University of Yamanashi" />
+                  </button>
+                  <button type="button" class="japan-thumb" data-src="assets/images/day5_fuji_personal.jpg" data-cap="At Mount Fuji • Yamanashi Prefecture, Japan" aria-label="Show Mount Fuji photo">
+                    <img src="assets/images/day5_fuji_personal.jpg" alt="Manob at Mount Fuji" />
+                  </button>
+                </div>
+              </div>
+
+              <div class="japan-info">
+                <p class="japan-lead">
+                  Selected by the <strong>Japan Science and Technology Agency (JST)</strong> and hosted by the <strong>University of Yamanashi, Japan</strong>, this seven day intensive academic exchange connected artificial intelligence, smart agriculture, robotics and communication laboratories, technical idea pitching (Ideathon), and Japanese scientific culture. Our selection from PUST was also featured in three national newspapers: <em>The Daily Campus</em>, <em>Kaler Kantha</em>, and <em>Amar Desh</em>.
+                </p>
+
+                <div class="japan-meta-grid">
+                  <div class="japan-meta-item">
+                    <small>Host Institution</small>
+                    <span>University of Yamanashi, Japan (JST Sakura Science)</span>
+                  </div>
+                  <div class="japan-meta-item">
+                    <small>Academic Focus</small>
+                    <span>AI, Deep Learning &amp; Smart Agriculture Systems</span>
+                  </div>
+                  <div class="japan-meta-item">
+                    <small>Laboratory Exposure</small>
+                    <span>Agricultural Robotics, Underwater Comm, AI &amp; 3D Animation Labs</span>
+                  </div>
+                  <div class="japan-meta-item">
+                    <small>National Press</small>
+                    <span>The Daily Campus, Kaler Kantha &amp; Amar Desh</span>
+                  </div>
+                </div>
+
+                <div class="japan-outcome">
+                  <strong><i class="fa-solid fa-sparkles"></i> Ideathon to Publication Impact:</strong> During the Day 4 Sakura Ideathon, I pitched <em>"AI Powered Rice Nutrient Deficiency Detection and Fertilizer and Pesticide Recommendation System"</em>, an idea that directly evolved into our Scopus indexed <strong>IEEE PECCII 2026</strong> publication (<em>Rice Nutrient Deficiency Detection Using Vision Transformer for Precision Agriculture</em>).
+                </div>
+
+                <div class="japan-actions">
+                  <button type="button" class="cert" data-cert-img="assets/certificates/sakura_certificate.png" data-cert-title="Sakura Science Exchange Program: Certificate of Achievement" data-cert-desc="Issued by Japan Science and Technology Agency (JST) & University of Yamanashi | 26 October to 1 November 2025">
+                    <i class="fa-solid fa-certificate"></i> View Official JST Certificate
+                  </button>
+                  <a class="xbtn" href="#publications">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Resulting IEEE Paper
+                  </a>
+                  <a class="xbtn" href="#gallery">
+                    <i class="fa-solid fa-images"></i> All 22 Japan Photos
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive 7 Day Journey Explorer -->
+            <div class="japan-days-box">
+              <div class="japan-days-head">
+                <h3><i class="fa-solid fa-route" style="color:var(--a-ink);margin-right:6px"></i> Seven Day Japan Journey &amp; Media Coverage</h3>
+                <span class="muted" style="font-size:.78rem">Click any day to explore milestones &amp; photos</span>
+              </div>
+
+              <div class="day-tabs" role="tablist" aria-label="Japan exchange days">
+                <button type="button" class="day-tab active" role="tab" aria-selected="true" data-day="day1">Day 1: Arrival</button>
+                <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="day2">Day 2: AI Foundations</button>
+                <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="day3">Day 3: Research Labs</button>
+                <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="day4">Day 4: Ideathon Pitch</button>
+                <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="day5">Day 5: Mount Fuji</button>
+                <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="day6">Day 6: Tokyo &amp; Museums</button>
+                <button type="button" class="day-tab" role="tab" aria-selected="false" data-day="press">Press Coverage</button>
+              </div>
+
+              <div class="day-panel active" id="panel-day1">
+                <p class="day-summary"><strong>Journey to Japan &amp; Warm Academic Welcome:</strong> Departed Bangladesh for Japan and received a warm welcome from University of Yamanashi professors upon arrival, marking the start of an inspiring Japan and Bangladesh academic collaboration.</p>
+                <div class="day-photos">
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day_1_plane.jpg" data-lb-title="Day 1: Journey to Japan" data-lb-desc="Aboard the flight from Bangladesh to Japan for the Sakura Science Exchange Program.">
+                    <div class="dp-img"><img src="assets/images/day_1_plane.jpg" alt="Flight to Japan" decoding="async" /></div>
+                    <span>Beginning the Journey to Japan</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day_1_recieved_by_professors.jpg" data-lb-title="Day 1: Welcomed by Professors" data-lb-desc="Sakura Science participants welcomed by University of Yamanashi faculty upon arrival in Japan.">
+                    <div class="dp-img"><img src="assets/images/day_1_recieved_by_professors.jpg" alt="Welcomed by professors" decoding="async" /></div>
+                    <span>Received by Yamanashi Professors</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="day-panel" id="panel-day2">
+                <p class="day-summary"><strong>Building the Foundations of Agricultural AI:</strong> Attended focused sessions on Python for agricultural data analytics, machine learning pipelines, and deep learning architectures tailored to real world smart farming challenges.</p>
+                <div class="day-photos">
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day2_ai_session.jpg" data-lb-title="Day 2: Agricultural AI & Data Analysis" data-lb-desc="Practical session on Python, AI, and agricultural data modeling at University of Yamanashi.">
+                    <div class="dp-img"><img src="assets/images/day2_ai_session.jpg" alt="Agricultural AI session" decoding="async" /></div>
+                    <span>AI, Python &amp; Agricultural Data</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day2_deep_learning.jpg" data-lb-title="Day 2: Deep Learning Lecture" data-lb-desc="Machine learning and deep learning technical seminar at the University of Yamanashi.">
+                    <div class="dp-img"><img src="assets/images/day2_deep_learning.jpg" alt="Deep learning lecture" decoding="async" /></div>
+                    <span>Machine &amp; Deep Learning Lecture</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="day-panel" id="panel-day3">
+                <p class="day-summary"><strong>Research Laboratory Visits &amp; Demonstrations:</strong> Explored five specialized laboratories at the University of Yamanashi, experiencing AI for agriculture research, underwater communication systems, automated grape cultivation robotics, communication labs, and 3D animation projects.</p>
+                <div class="day-photos">
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day3_ai_agriculture.jpg" data-lb-title="Day 3: AI for Agriculture Research" data-lb-desc="Research discussion on smart farming and computer vision applications in agriculture.">
+                    <div class="dp-img"><img src="assets/images/day3_ai_agriculture.jpg" alt="AI agriculture lab" decoding="async" /></div>
+                    <span>AI for Agriculture Lab</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day3_agri_robotics.jpg" data-lb-title="Day 3: Agricultural Robotics Lab" data-lb-desc="Agricultural robotics and automated grape cultivation laboratory demonstration.">
+                    <div class="dp-img"><img src="assets/images/day3_agri_robotics.jpg" alt="Agricultural robotics lab" decoding="async" /></div>
+                    <span>Agricultural Robotics &amp; Automated Cultivation</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day3_underwater_lab.jpg" data-lb-title="Day 3: Underwater Communication Lab" data-lb-desc="Technical visit to the Underwater Communication Laboratory.">
+                    <div class="dp-img"><img src="assets/images/day3_underwater_lab.jpg" alt="Underwater communication lab" decoding="async" /></div>
+                    <span>Underwater Communication Lab</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day3_communication_lab.jpg" data-lb-title="Day 3: Communication Lab Presentation" data-lb-desc="Technical presentation and lab discussion inside the communication laboratory.">
+                    <div class="dp-img"><img src="assets/images/day3_communication_lab.jpg" alt="Communication lab" decoding="async" /></div>
+                    <span>Communication Lab Presentation</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day3_3d_animation.jpg" data-lb-title="Day 3: 3D Animation Project Session" data-lb-desc="Interactive demonstration of 3D animation and digital media projects.">
+                    <div class="dp-img"><img src="assets/images/day3_3d_animation.jpg" alt="3D animation session" decoding="async" /></div>
+                    <span>3D Animation Project Session</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="day-panel" id="panel-day4">
+                <p class="day-summary"><strong>From Learning to Creating, The Sakura Ideathon:</strong> Collaborated on problem formulation and presented my research concept, <em>"AI Powered Rice Nutrient Deficiency Detection and Fertilizer and Pesticide Recommendation System"</em>, which later became my Scopus indexed IEEE PECCII 2026 paper.</p>
+                <div class="day-photos">
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day4_ideathon.jpg" data-lb-title="Day 4: Sakura Science Ideathon" data-lb-desc="Collaborative brainstorming and research ideation during the Sakura Science Ideathon.">
+                    <div class="dp-img"><img src="assets/images/day4_ideathon.jpg" alt="Sakura Science Ideathon" decoding="async" /></div>
+                    <span>Developing the Research Idea</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day4_presentation.jpg" data-lb-title="Day 4: Presenting AI for Agriculture Concept" data-lb-desc="Presenting AI Powered Rice Nutrient Deficiency Detection and Recommendation System at University of Yamanashi.">
+                    <div class="dp-img"><img src="assets/images/day4_presentation.jpg" alt="Ideathon presentation" decoding="async" /></div>
+                    <span>Presenting My AI Concept</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="day-panel" id="panel-day5">
+                <p class="day-summary"><strong>Experiencing Japan Beyond the Laboratory:</strong> Visited Mount Fuji with the Sakura Science delegation, reflecting on Japanese discipline, precision, and harmony between technology and nature.</p>
+                <div class="day-photos">
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day5_fuji_group.jpg" data-lb-title="Day 5: Sakura Delegation at Mount Fuji" data-lb-desc="Sakura Science Exchange Program group photo with Mount Fuji in the background.">
+                    <div class="dp-img"><img src="assets/images/day5_fuji_group.jpg" alt="Group at Mount Fuji" decoding="async" /></div>
+                    <span>Sakura Science Group at Mt. Fuji</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day5_fuji_personal.jpg" data-lb-title="Day 5: At Mount Fuji" data-lb-desc="Personal milestone at Mount Fuji during the Sakura Science Exchange Program.">
+                    <div class="dp-img"><img src="assets/images/day5_fuji_personal.jpg" alt="Manob at Mount Fuji" decoding="async" /></div>
+                    <span>A Personal Moment at Mt. Fuji</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="day-panel" id="panel-day6">
+                <p class="day-summary"><strong>Tokyo Science &amp; Cultural Exploration:</strong> Visited the Science Museum, Sensō-ji Temple &amp; Kaminarimon Gate in Asakusa, and the Tokyo National Museum, gaining rich perspective on Japan's heritage and scientific innovation.</p>
+                <div class="day-photos">
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day6_science_museum.jpg" data-lb-title="Day 6: Science Museum, Tokyo" data-lb-desc="Sakura Science group visit to the Science Museum in Tokyo.">
+                    <div class="dp-img"><img src="assets/images/day6_science_museum.jpg" alt="Science Museum Tokyo" decoding="async" /></div>
+                    <span>Science Museum, Tokyo</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day6_kaminarimon.jpg" data-lb-title="Day 6: Kaminarimon Gate, Asakusa" data-lb-desc="Sakura Science delegation at Kaminarimon Gate, Sensō-ji Temple, Asakusa.">
+                    <div class="dp-img"><img src="assets/images/day6_kaminarimon.jpg" alt="Kaminarimon Gate" decoding="async" /></div>
+                    <span>Kaminarimon Gate, Asakusa</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day6_sensoji.jpg" data-lb-title="Day 6: Sensō-ji Temple Area" data-lb-desc="Exploring the historic Sensō-ji Temple precinct in Asakusa, Tokyo.">
+                    <div class="dp-img"><img src="assets/images/day6_sensoji.jpg" alt="Sensoji Temple" decoding="async" /></div>
+                    <span>Sensō-ji Temple, Tokyo</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/day6_tokyo_museum.jpg" data-lb-title="Day 6: Tokyo National Museum" data-lb-desc="Cultural visit to the Tokyo National Museum.">
+                    <div class="dp-img"><img src="assets/images/day6_tokyo_museum.jpg" alt="Tokyo National Museum" decoding="async" /></div>
+                    <span>Tokyo National Museum</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="day-panel" id="panel-press">
+                <p class="day-summary"><strong>National Media Coverage of Selection:</strong> Selection of PUST students for Japan's Sakura Science Exchange Program was covered across major Bangladeshi national news outlets.</p>
+                <div class="day-photos">
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/The_daily_campus.jpg" data-lb-title="Press Coverage: The Daily Campus" data-lb-desc="The Daily Campus coverage of PUST students' selection for the Sakura Science Exchange Program in Japan.">
+                    <div class="dp-img"><img src="assets/images/The_daily_campus.jpg" alt="The Daily Campus news" decoding="async" /></div>
+                    <span>The Daily Campus Feature</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/kaler_kantha.jpg" data-lb-title="Press Coverage: Kaler Kantha" data-lb-desc="Kaler Kantha national daily coverage of the Sakura Science selection.">
+                    <div class="dp-img"><img src="assets/images/kaler_kantha.jpg" alt="Kaler Kantha news" decoding="async" /></div>
+                    <span>Kaler Kantha Feature</span>
+                  </button>
+                  <button type="button" class="day-photo-card" data-lb-src="assets/images/amar_desh.jpg" data-lb-title="Press Coverage: Amar Desh" data-lb-desc="Amar Desh newspaper coverage of the Japan academic exchange delegation.">
+                    <div class="dp-img"><img src="assets/images/amar_desh.jpg" alt="Amar Desh news" decoding="async" /></div>
+                    <span>Amar Desh Feature</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <blockquote class="japan-quote">
+              <i class="fa-solid fa-quote-left"></i>
+              <span>What Sakura changed for me: I began to think more deeply about how AI moves from an isolated model into a real system shaped by sensing, communication, automation, people, and practical constraints.</span>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: EDUCATION -->
+      <section class="sec bg-teal" id="education" data-acc="blue">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+              <div>
+                <div class="sec-eyebrow">Academic Background</div>
+                <h2>Academic Credentials</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="etl">
+              <div class="etl-i" data-acc="blue">
+                <div class="etl-y">2021 to 2026<br /><span style="font-weight:600;font-size:.74rem;color:var(--muted)">Session 2020/21</span></div>
+                <div class="etl-dot"></div>
+                <div class="etl-b">
+                  <h3>B.Sc. in Information and Communication Engineering (ICE)</h3>
+                  <div class="edu-inst linked">
+                    <span>Department of ICE, Pabna University of Science and Technology (PUST), Pabna, Bangladesh</span>
+                    <a class="xbtn" href="https://www.pust.ac.bd/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> PUST</a>
+                  </div>
+                  <p class="edu-desc">
+                    Graduated with a B.Sc. in Information and Communication Engineering, securing 3rd Position in the batch with a focus on Artificial Intelligence, Deep Learning, Computer Vision, Medical Image Analysis, and Multimodal Signal Processing. Student ID: 210624.
+                  </p>
+                  <div class="edu-chips">
+                    <span class="chip"><i class="fa-solid fa-star"></i> CGPA: 3.80 / 4.00</span>
+                    <span class="chip" data-acc="teal"><i class="fa-solid fa-medal"></i> 3rd Position</span>
+                    <span class="chip line">MEXT Scale: 2.50 / 3.00</span>
+                    <span class="chip" data-acc="gold"><i class="fa-solid fa-award"></i> Selected for Dean's Award</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="etl-i" data-acc="teal">
+                <div class="etl-y">2018 to 2020</div>
+                <div class="etl-dot"></div>
+                <div class="etl-b">
+                  <h3>Higher Secondary School Certificate (HSC)</h3>
+                  <div class="edu-inst">Saint Gregory High School and College, Dhaka, Bangladesh</div>
+                  <p class="edu-desc">Completed Higher Secondary education in Science with full academic distinction.</p>
+                  <div class="edu-chips">
+                    <span class="chip"><i class="fa-solid fa-check"></i> GPA: 5.00 / 5.00</span>
+                    <span class="chip line">Science Division</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="etl-i" data-acc="blue">
+                <div class="etl-y">2016 to 2018</div>
+                <div class="etl-dot"></div>
+                <div class="etl-b">
+                  <h3>Secondary School Certificate (SSC)</h3>
+                  <div class="edu-inst">Karihata High School, Gazipur, Bangladesh</div>
+                  <p class="edu-desc">Completed Secondary School education in Science with highest grade honors.</p>
+                  <div class="edu-chips">
+                    <span class="chip"><i class="fa-solid fa-check"></i> GPA: 5.00 / 5.00</span>
+                    <span class="chip line">Science Division</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: RESEARCH EXPERIENCE & APPOINTMENTS -->
+      <section class="sec bg-paper" id="experience" data-acc="cyan">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-flask"></i></span>
+              <div>
+                <div class="sec-eyebrow">Career Trajectory</div>
+                <h2>Research Experience &amp; Appointments</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="oc-list">
+
+              <!-- Card 1: Research Assistant at PUST -->
+              <article class="oc" data-acc="blue">
+                <div class="oc-h">
+                  <h3>Dept. of ICE (RTTC), Pabna University of Science and Technology</h3>
+                  <span class="oc-dash"></span>
+                  <span class="chip"><i class="fa-solid fa-certificate"></i> PUST Certified RA</span>
+                </div>
+                <div class="oc-tl">
+                  <div class="oc-r">
+                    <div class="oc-t">Nov 2025 to Jul 2026</div>
+                    <div class="oc-dot"></div>
+                    <div class="oc-b">
+                      <div class="exp-pos-name">Research Assistant (Funded Research Project)</div>
+                      <div class="exp-pos-sub">Supervisor: Dr. Md. Sarwar Hosain • RTTC, Dept. of ICE, PUST</div>
+                      <ul class="bul" style="margin-top:.35rem">
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Multimodal Mental Health AI:</b> Contributed to multimodal deep learning research combining <strong>EEG, facial, and speech features</strong> for stress, depression, and anxiety detection in university students.</span></li>
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Original Bengali Dataset Curation:</b> Developed an original Bengali audio and visual dataset for university student depression screening featuring <strong>170 participants, 1,698 facial images, 168 voice recordings, and DASS derived labels</strong>. This dataset serves as the foundation for a first author 29th ICCIT 2026 submission and a journal manuscript in preparation.</span></li>
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Full Cycle Research Execution:</b> Supported applied AI experimentation, model evaluation, documentation, and collaborative manuscript preparation.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card 2: University of Yamanashi (Japan) -->
+              <article class="oc" data-acc="rose">
+                <div class="oc-h">
+                  <h3>University of Yamanashi, JST Sakura Science Exchange Program, Japan</h3>
+                  <span class="oc-dash"></span>
+                  <span class="chip">International Exchange</span>
+                  <button type="button" class="xbtn" data-cert-img="assets/certificates/sakura_certificate.png" data-cert-title="Sakura Science Exchange Program: Certificate of Achievement" data-cert-desc="Japan Science and Technology Agency / University of Yamanashi | 26 October to 1 November 2025">
+                    <i class="fa-solid fa-image"></i> Proof
+                  </button>
+                </div>
+                <div class="oc-tl">
+                  <div class="oc-r">
+                    <div class="oc-t">26 Oct to 1 Nov 2025</div>
+                    <div class="oc-dot"></div>
+                    <div class="oc-b">
+                      <div class="exp-pos-name">International Exchange Attendee &amp; Ideathon Presenter</div>
+                      <div class="exp-pos-sub">Host: University of Yamanashi, Yamanashi Prefecture, Japan</div>
+                      <ul class="bul" style="margin-top:.35rem">
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Intensive AI &amp; Smart Agriculture Training:</b> Completed seven days of technical seminars, Python and deep learning workshops, and visits to Agricultural Robotics, Underwater Communication, and AI laboratories.</span></li>
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Research Ideathon to IEEE Publication:</b> Pitched an AI powered rice nutrient deficiency detection system that directly evolved into a published, Scopus indexed <strong>IEEE PECCII 2026</strong> conference paper.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card 3: Academic AI Research Collaborations -->
+              <article class="oc" data-acc="teal">
+                <div class="oc-h">
+                  <h3>Applied AI &amp; Deep Learning Research Collaborations (PUST)</h3>
+                  <span class="oc-dash"></span>
+                  <span class="chip">Academic Research</span>
+                </div>
+                <div class="oc-tl">
+                  <div class="oc-r">
+                    <div class="oc-t">2025 to 2026</div>
+                    <div class="oc-dot"></div>
+                    <div class="oc-b">
+                      <div class="exp-pos-name">Media Forensics, Precision Agriculture &amp; Medical Diagnostics</div>
+                      <ul class="bul" style="margin-top:.25rem">
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Deepfake Forensics:</b> Led a comparative CNN, ResNet, and Vision Transformer study accepted at <strong>6th EESP 2026 (Kobe, Japan)</strong> and coauthored a CNN and XceptionNet pipeline published in <strong>IEEE COMPAS 2025</strong>.</span></li>
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Medical Image AI:</b> Designed a dual stream attention CNN for PCOS ultrasound detection (ready for <em>IEEE Access</em>), ResNeXt50 and Transformer hybrid for early stroke detection (IEEE PECCII 2026), and MobileNet/VGG19 ensemble for CT lung nodules.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="oc-r">
+                    <div class="oc-t">2024 to 2025</div>
+                    <div class="oc-dot"></div>
+                    <div class="oc-b">
+                      <div class="exp-pos-name">Medical Segmentation &amp; Speech Emotion Recognition</div>
+                      <ul class="bul" style="margin-top:.25rem">
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Lung Segmentation (XR-U-Net):</b> Contributed to deep learning based lung segmentation published in <strong>27th IEEE ICCIT 2024</strong> (IEEE Xplore, Scopus Indexed).</span></li>
+                        <li><i class="fa-solid fa-circle-dot"></i><span><b>Bone Conducted Speech Emotion AI:</b> Coauthored attention based deep learning research for scalable speech emotion recognition published in <strong>IEEE COMPAS 2025</strong>.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: ANIMATED METRICS BAR -->
+      <section class="metrics-sec" id="metrics" data-acc="blue" aria-label="Key academic metrics">
+        <div class="metrics">
+          <div class="metric" data-acc="indigo">
+            <b data-count="10" data-suffix="">10</b>
+            <span>Publications &amp; Manuscripts</span>
+          </div>
+          <div class="metric" data-acc="rose">
+            <b data-count="1" data-suffix="">1</b>
+            <span>Japan Exchange (Sakura)</span>
+          </div>
+          <div class="metric" data-acc="gold">
+            <b data-count="9" data-suffix="">9</b>
+            <span>Verified Credentials</span>
+          </div>
+          <div class="metric" data-acc="teal">
+            <b data-count="3.80" data-decimals="2">3.80</b>
+            <span>CGPA (3rd Position • Dean's Award)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: SKILLS -->
+      <section class="sec alt" id="skills" data-acc="teal">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-microchip"></i></span>
+              <div>
+                <div class="sec-eyebrow">Core Expertise</div>
+                <h2>Technical Capabilities</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="grid g-2">
+              <article class="card acc-top" data-acc="blue">
+                <div class="skill-h">
+                  <span class="sec-icon"><i class="fa-solid fa-brain"></i></span>
+                  <div>
+                    <h3>Deep Learning &amp; Applied AI</h3>
+                    <p>Vision, Medical Imaging &amp; Multimodal Systems</p>
+                  </div>
+                </div>
+                <ul class="bul">
+                  <li><i class="fa-solid fa-caret-right"></i><span><b>Computer Vision Architectures:</b> CNNs, ResNet, ResNeXt50, XceptionNet, MobileNet, VGG19, Vision Transformers (ViT), and Hybrid CNN and Transformer pipelines.</span></li>
+                  <li><i class="fa-solid fa-caret-right"></i><span><b>Medical Image Analysis:</b> Lung segmentation (XR-U-Net), CT lung nodule classification, early stroke abnormality detection, and dual stream attention CNNs for PCOS ultrasound imaging.</span></li>
+                  <li><i class="fa-solid fa-caret-right"></i><span><b>Multimodal &amp; Affective AI:</b> Quality aware audio and visual fusion, EEG + facial + speech integration for mental health screening, and attention based speech emotion recognition.</span></li>
+                  <li><i class="fa-solid fa-caret-right"></i><span><b>Media Forensics &amp; Precision Ag:</b> Multiclass deepfake detection, tri backbone fusion, and Vision Transformer based rice nutrient deficiency detection.</span></li>
+                </ul>
+              </article>
+
+              <article class="card acc-top" data-acc="teal">
+                <div class="skill-h">
+                  <span class="sec-icon"><i class="fa-solid fa-code"></i></span>
+                  <div>
+                    <h3>Engineering, Data &amp; Research</h3>
+                    <p>Programming, Datasets &amp; Scientific Communication</p>
+                  </div>
+                </div>
+                <ul class="bul">
+                  <li><i class="fa-solid fa-caret-right"></i><span><b>Programming &amp; Querying:</b> Python for machine learning and agricultural or biomedical data analysis; SQL (HackerRank Basic &amp; Intermediate Certified).</span></li>
+                  <li><i class="fa-solid fa-caret-right"></i><span><b>Original Dataset Engineering:</b> Human subject data collection, DASS clinical labeling, and multimodal synchronization (170 participants, 1,698 images, 168 audio clips).</span></li>
+                  <li><i class="fa-solid fa-caret-right"></i><span><b>Experimental Rigor:</b> Comparative benchmarking, ensemble learning, attention based feature fusion, ablation studies, and IEEE manuscript preparation.</span></li>
+                  <li><i class="fa-solid fa-caret-right"></i><span><b>Presentation &amp; Leadership:</b> International Ideathon pitching (Japan), IEEE conference presentations (COMPAS, PECCII), and champion level academic debating.</span></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: PUBLICATIONS & MANUSCRIPTS -->
+      <section class="sec" id="publications" data-acc="indigo">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-book-open"></i></span>
+              <div>
+                <div class="sec-eyebrow">Scholarly Output</div>
+                <h2>Publications &amp; Manuscripts</h2>
+              </div>
+            </div>
+            <div class="sec-tools" onclick="event.stopPropagation()">
+              <label class="pub-search" aria-label="Search publications">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" id="pubSearch" placeholder="Search title, venue, or topic..." />
+              </label>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="filters" id="pubFilters" role="group" aria-label="Filter publications">
+              <button type="button" class="fbtn active" data-filter="all">All Manuscripts (10)</button>
+              <button type="button" class="fbtn" data-filter="published">Published (5)</button>
+              <button type="button" class="fbtn" data-filter="accepted">Accepted (1)</button>
+              <button type="button" class="fbtn" data-filter="submitted">Submitted / Ready (4)</button>
+              <button type="button" class="fbtn" data-filter="first">First Author (3)</button>
+            </div>
+
+            <div class="pubs" id="pubList">
+
+              <!-- 1: Accepted Japan EESP 2026 (First Author) -->
+              <article class="pub" data-acc="rose" data-status="accepted" data-role="first">
+                <div class="pub-y"><b>2026</b><small>Jan 2026</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Accepted • Japan</span>
+                    <span class="chip line">First Author</span>
+                    <span class="chip line">Scopus / Ei Planned</span>
+                    <span class="spacer"></span>
+                    <span class="muted" style="font-size:.74rem;font-weight:600"><i class="fa-regular fa-clock"></i> DOI Pending</span>
+                  </div>
+                  <h3>A Comparative Evaluation of CNN, ResNet, and Vision Transformers for Deepfake Detection</h3>
+                  <p class="pub-au"><span class="me">M. C. Chanda</span>, N. T. Susmi, M. S. Hosain, M. N. Hossain, and T. Shimamura.</p>
+                  <p class="pub-j">6th International Conference on Electronic Engineering and Signal Processing (EESP 2026), Kobe, Japan, 16–18 January 2026.</p>
+                </div>
+              </article>
+
+              <!-- 2: Published IEEE PECCII 2026 (Precision Ag - Sakura Ideathon origin) -->
+              <article class="pub" data-acc="emerald" data-status="published" data-role="second">
+                <div class="pub-y"><b>2026</b><small>Jun 2026</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Published • Scopus</span>
+                    <span class="chip line">Second Author</span>
+                    <span class="chip" data-acc="rose"><i class="fa-solid fa-torii-gate"></i> Sakura Ideathon Origin</span>
+                    <span class="spacer"></span>
+                    <a class="xbtn" href="https://doi.org/10.1109/PECCII70991.2026.11661872" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-solid fa-link"></i> DOI
+                    </a>
+                  </div>
+                  <h3>Rice Nutrient Deficiency Detection Using Vision Transformer for Precision Agriculture</h3>
+                  <p class="pub-au">K. Ahmad, <span class="me">M. C. Chanda</span>, A. Islam, M. M. Khatun, S. R. Al Ahmed, and M. S. Hosain.</p>
+                  <p class="pub-j">IEEE International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (IEEE PECCII), Pabna, Bangladesh, 2026.</p>
+                </div>
+              </article>
+
+              <!-- 3: Published IEEE PECCII 2026 (Early Stroke) -->
+              <article class="pub" data-acc="emerald" data-status="published" data-role="second">
+                <div class="pub-y"><b>2026</b><small>Jun 2026</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Published</span>
+                    <span class="chip line">Second Author</span>
+                    <span class="spacer"></span>
+                    <a class="xbtn" href="https://doi.org/10.1109/PECCII70991.2026.11661850" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-solid fa-link"></i> DOI
+                    </a>
+                  </div>
+                  <h3>ResNeXt50-Guided Hybrid CNN–Transformer Framework for Early Stroke Abnormality Detection: A Comparative Deep Learning Study</h3>
+                  <p class="pub-au">N. T. Susmi, <span class="me">M. C. Chanda</span>, S. H. Turza, A. Ferdaush, M. S. Hosain, and M. S. Uddin.</p>
+                  <p class="pub-j">IEEE PECCII, Pabna, Bangladesh, 2026.</p>
+                </div>
+              </article>
+
+              <!-- 4: Published IEEE COMPAS 2025 (DeepFake XceptionNet) -->
+              <article class="pub" data-acc="emerald" data-status="published" data-role="second">
+                <div class="pub-y"><b>2025</b><small>Oct 2025</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Published • Scopus</span>
+                    <span class="chip line">Second Author</span>
+                    <span class="spacer"></span>
+                    <a class="xbtn" href="https://doi.org/10.1109/COMPAS67506.2025.11381636" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-solid fa-link"></i> DOI
+                    </a>
+                  </div>
+                  <h3>Enhancing DeepFake Classification Performance Using a CNN and XceptionNet-Based Pipeline</h3>
+                  <p class="pub-au">N. T. Susmi, <span class="me">M. C. Chanda</span>, M. S. Hosain, M. R. Hossen, M. A. Hossain, and A. F. M. Z. Abadin.</p>
+                  <p class="pub-j">2025 IEEE 2nd International Conference on Computing, Applications and Systems (COMPAS 2025), Kushtia, Bangladesh, 2025, pp. 1–6.</p>
+                </div>
+              </article>
+
+              <!-- 5: Published IEEE ICCIT 2024 (XR-U-Net) -->
+              <article class="pub" data-acc="emerald" data-status="published" data-role="third">
+                <div class="pub-y"><b>2024</b><small>Dec 2024</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Published • Scopus</span>
+                    <span class="chip line">Third Author</span>
+                    <span class="spacer"></span>
+                    <a class="xbtn" href="https://doi.org/10.1109/ICCIT64611.2024.11022346" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-solid fa-link"></i> DOI
+                    </a>
+                  </div>
+                  <h3>Deep Learning Based Lung Image Segmentation Using XR-U-Net</h3>
+                  <p class="pub-au">S. K. Ray, A. Islam, <span class="me">M. C. Chanda</span>, N. Islam, M. A. Hossain, M. A. F. M. R. Hasan, and Alamin.</p>
+                  <p class="pub-j">2024 27th International Conference on Computer and Information Technology (ICCIT 2024), Cox's Bazar, Bangladesh, 2024, pp. 2659–2664.</p>
+                </div>
+              </article>
+
+              <!-- 6: Published IEEE COMPAS 2025 (Speech Emotion) -->
+              <article class="pub xtra" data-acc="emerald" data-status="published" data-role="coauthor">
+                <div class="pub-y"><b>2025</b><small>Oct 2025</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Published • Scopus</span>
+                    <span class="chip line">Co-Author</span>
+                    <span class="spacer"></span>
+                    <a class="xbtn" href="https://doi.org/10.1109/COMPAS67506.2025.11381631" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-solid fa-link"></i> DOI
+                    </a>
+                  </div>
+                  <h3>Attention-Based Deep Learning for Scalable Speech Emotion Recognition with Synthetic Bone-Conducted Speech</h3>
+                  <p class="pub-au">M. I. S. Shad, S. Khan, M. S. Hosain, A. Mahdi, <span class="me">M. C. Chanda</span>, and M. R. Hossen.</p>
+                  <p class="pub-j">2025 IEEE 2nd International Conference on Computing, Applications and Systems (COMPAS 2025), Kushtia, Bangladesh, 2025, pp. 1–6.</p>
+                </div>
+              </article>
+
+              <!-- 7: Journal Manuscript Ready (First Author) -->
+              <article class="pub xtra" data-acc="indigo" data-status="submitted" data-role="first">
+                <div class="pub-y"><b>2026</b><small>Journal</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Journal Manuscript • Ready</span>
+                    <span class="chip line">First Author</span>
+                    <span class="chip line">Target: IEEE Access</span>
+                  </div>
+                  <h3>A Hybrid Dual-Stream CNN With Attention-Based Feature Fusion for PCOS Detection From Ultrasound Images</h3>
+                  <p class="pub-au"><span class="me">M. C. Chanda</span> et al.</p>
+                  <p class="pub-j">Ready for submission to IEEE Access (Target Journal: Scopus Indexed).</p>
+                </div>
+              </article>
+
+              <!-- 8: Submitted 29th ICCIT 2026 (First Author - Depression Dataset) -->
+              <article class="pub xtra" data-acc="amber" data-status="submitted" data-role="first">
+                <div class="pub-y"><b>2026</b><small>Submitted</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Submitted • ICCIT 2026</span>
+                    <span class="chip line">First Author</span>
+                    <span class="chip line">Paper ID: 541</span>
+                  </div>
+                  <h3>A Novel Audio–Visual Dataset for University-Student Depression Screening with Quality-Aware Multimodal Fusion</h3>
+                  <p class="pub-au"><span class="me">M. C. Chanda</span> et al.</p>
+                  <p class="pub-j">29th International Conference on Computer and Information Technology (ICCIT 2026); built on original 170-participant Bengali multimodal dataset.</p>
+                </div>
+              </article>
+
+              <!-- 9: Submitted 29th ICCIT 2026 (Second Author) -->
+              <article class="pub xtra" data-acc="amber" data-status="submitted" data-role="second">
+                <div class="pub-y"><b>2026</b><small>Submitted</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Submitted • ICCIT 2026</span>
+                    <span class="chip line">Second Author</span>
+                    <span class="chip line">Paper ID: 820</span>
+                  </div>
+                  <h3>Adaptive Tri-Backbone Fusion for Multi-Class Deepfake Detection</h3>
+                  <p class="pub-au"><span class="me">M. C. Chanda</span> (Second Author) et al.</p>
+                  <p class="pub-j">29th International Conference on Computer and Information Technology (ICCIT 2026).</p>
+                </div>
+              </article>
+
+              <!-- 10: Submitted 29th ICCIT 2026 (Co-author) -->
+              <article class="pub xtra" data-acc="amber" data-status="submitted" data-role="coauthor">
+                <div class="pub-y"><b>2026</b><small>Submitted</small></div>
+                <div class="pub-body">
+                  <div class="pub-meta">
+                    <span class="chip">Submitted • ICCIT 2026</span>
+                    <span class="chip line">Co-Author</span>
+                    <span class="chip line">Paper ID: 2737</span>
+                  </div>
+                  <h3>A Two-Stage MobileNet and VGG19 Ensemble for Lung Nodule Classification from CT Images</h3>
+                  <p class="pub-au"><span class="me">M. C. Chanda</span> (Co-Author) et al.</p>
+                  <p class="pub-j">29th International Conference on Computer and Information Technology (ICCIT 2026).</p>
+                </div>
+              </article>
+
+            </div>
+
+            <div class="empty" id="pubEmpty" hidden>
+              <i class="fa-regular fa-file-excel"></i>
+              <span>No manuscripts match your current search or filter.</span>
+            </div>
+
+            <div class="more" id="pubMoreWrap">
+              <button type="button" class="fbtn" id="pubMoreBtn">View all 10 manuscripts</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: RECENT UPDATES TICKER -->
+      <section class="sec alt" id="research-focus" data-acc="violet">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-bolt"></i></span>
+              <div>
+                <div class="sec-eyebrow">Direction &amp; Milestones</div>
+                <h2>Recent Updates</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="card acc-top" data-acc="amber">
+              <div class="rf-h">
+                <span class="live"></span>
+                <span>Live Academic Timeline (hover to pause)</span>
+              </div>
+              <div class="news-view is-scroll">
+                <div class="news-track scroll" id="newsTrack" style="--dur: 34s">
+                  <div class="news-grp">
+                    <div class="news-i"><span class="news-d">Aug 2026</span><span class="news-t">Earned <strong>SQL (Intermediate)</strong> Certificate of Accomplishment from HackerRank.</span></div>
+                    <div class="news-i"><span class="news-d">Jul 2026</span><span class="news-t">Completed PUST certified <strong>Research Assistantship</strong> in multimodal stress &amp; depression detection under Dr. Md. Sarwar Hosain.</span></div>
+                    <div class="news-i"><span class="news-d">2026</span><span class="news-t">Submitted 3 manuscripts to <strong>29th IEEE ICCIT 2026</strong> (including a first author Bengali depression dataset paper) &amp; finalized PCOS journal manuscript for <em>IEEE Access</em>.</span></div>
+                    <div class="news-i"><span class="news-d">Jun 2026</span><span class="news-t">Published and presented two papers at <strong>IEEE PECCII 2026</strong>, including the Vision Transformer agriculture paper born from the Sakura Japan Ideathon.</span></div>
+                    <div class="news-i"><span class="news-d">Jan 2026</span><span class="news-t">First author deepfake detection paper accepted at <strong>6th EESP 2026, Kobe, Japan</strong>.</span></div>
+                    <div class="news-i"><span class="news-d">Nov 2025</span><span class="news-t">Appointed <strong>Research Assistant</strong> at RTTC, Dept. of ICE, PUST and selected for the <strong>Dean's Award</strong> (CGPA 3.80 / 4.00, 3rd Position).</span></div>
+                    <div class="news-i"><span class="news-d">Oct 2025</span><span class="news-t">Attended <strong>Sakura Science Exchange Program</strong> at University of Yamanashi, Japan, featured in <em>The Daily Campus</em>, <em>Kaler Kantha</em>, and <em>Amar Desh</em>.</span></div>
+                    <div class="news-i"><span class="news-d">Oct 2025</span><span class="news-t">Presented two papers at <strong>IEEE COMPAS 2025</strong> (DeepFake Forensics &amp; Speech Emotion Recognition).</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: EXTRACURRICULAR ACTIVITIES -->
+      <section class="sec" id="extracurricular" data-acc="amber">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-people-group"></i></span>
+              <div>
+                <div class="sec-eyebrow">Beyond Research</div>
+                <h2>Extracurricular Activities</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="oc-list">
+              <article class="oc" data-acc="blue">
+                <div class="oc-h">
+                  <h3>ICE Fiesta 2025, Dept. of Information &amp; Communication Engineering, PUST</h3>
+                  <span class="oc-dash"></span>
+                  <span class="chip">Champion</span>
+                  <button type="button" class="xbtn" data-cert-img="assets/certificates/debate_champion.jpeg" data-cert-title="ICE Fiesta 2025: Debate Competition Champion" data-cert-desc="Team Voice of Victory | Department of Information & Communication Engineering, PUST">
+                    <i class="fa-solid fa-image"></i> Proof
+                  </button>
+                </div>
+                <div class="oc-tl">
+                  <div class="oc-r">
+                    <div class="oc-t">2025</div>
+                    <div class="oc-dot"></div>
+                    <div class="oc-b">
+                      <div class="exp-pos-name">Debate Competition Champion (Team "Voice of Victory")</div>
+                      <p class="edu-desc">Won first place in the departmental debate competition during ICE Fiesta 2025, demonstrating structured argumentation, critical thinking, and persuasive public speaking.</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="oc" data-acc="teal">
+                <div class="oc-h">
+                  <h3>ICE Shortbar Football Tournament 2025, PUST</h3>
+                  <span class="oc-dash"></span>
+                  <span class="chip">Runner Up</span>
+                  <button type="button" class="xbtn" data-cert-img="assets/certificates/football_runnerup.jpeg" data-cert-title="ICE Shortbar Football Tournament 2025: Runner Up" data-cert-desc="Interbatch sports competition among running ICE batches at PUST.">
+                    <i class="fa-solid fa-image"></i> Proof
+                  </button>
+                </div>
+                <div class="oc-tl">
+                  <div class="oc-r">
+                    <div class="oc-t">2025</div>
+                    <div class="oc-dot"></div>
+                    <div class="oc-b">
+                      <div class="exp-pos-name">Tournament Runner Up</div>
+                      <p class="edu-desc">Competed among running batches in the Department of ICE Shortbar Football Tournament 2025, strengthening teamwork, resilience, and campus engagement.</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: TRAINING, AWARDS & CERTIFICATIONS -->
+      <section class="sec alt" id="awards" data-acc="gold">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-award"></i></span>
+              <div>
+                <div class="sec-eyebrow">Recognition &amp; Credentials</div>
+                <h2>Awards, Training &amp; Certifications</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="filters" id="certFilters" role="group" aria-label="Filter certifications">
+              <button type="button" class="fbtn active" data-cfilter="all">All (10)</button>
+              <button type="button" class="fbtn" data-cfilter="international">International (1)</button>
+              <button type="button" class="fbtn" data-cfilter="research">Research Conferences (4)</button>
+              <button type="button" class="fbtn" data-cfilter="technical">Technical (2)</button>
+              <button type="button" class="fbtn" data-cfilter="awards">Awards &amp; Sports (3)</button>
+            </div>
+
+            <div class="grid g-2" id="certGrid">
+
+              <!-- 1: Sakura Science Certificate -->
+              <article class="card aw" data-acc="rose" data-cat="international">
+                <div class="aw-ic"><i class="fa-solid fa-torii-gate"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">26 Oct to 1 Nov 2025</span><span class="chip line">International</span></div>
+                  <h3>Sakura Science Exchange Program: Certificate of Achievement</h3>
+                  <div class="aw-org">Japan Science and Technology Agency (JST) / University of Yamanashi</div>
+                  <p class="aw-d clamp">Awarded for completing the intensive seven day international research exchange in AI, smart agriculture, lab visits, and technical Ideathon presentation in Japan.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/sakura_certificate.png" data-cert-title="Sakura Science Exchange Program: Certificate of Achievement" data-cert-desc="JST & University of Yamanashi, Japan | 26 October to 1 November 2025">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 2: Dean's Award Selection -->
+              <article class="card aw" data-acc="gold" data-cat="awards">
+                <div class="aw-ic"><i class="fa-solid fa-trophy"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">3rd Position</span><span class="chip line">CGPA 3.80 / 4.00</span></div>
+                  <h3>Selected for the Dean's Award</h3>
+                  <div class="aw-org">Pabna University of Science and Technology (PUST)</div>
+                  <p class="aw-d clamp">Recognized for sustained academic excellence upon graduating 3rd in B.Sc. in Information and Communication Engineering (3.80 / 4.00 CGPA; 2.50 / 3.00 MEXT Scale).</p>
+                  <button type="button" class="aw-more">more</button>
+                </div>
+              </article>
+
+              <!-- 3: PECCII 2026 762 -->
+              <article class="card aw" data-acc="gold" data-cat="research">
+                <div class="aw-ic"><i class="fa-solid fa-microscope"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">17 to 18 Jun 2026</span><span class="chip line">Paper ID: 762</span></div>
+                  <h3>IEEE PECCII 2026: Rice Nutrient Deficiency Detection (ViT)</h3>
+                  <div class="aw-org">IEEE PECCII • Pabna University of Science and Technology</div>
+                  <p class="aw-d clamp">Conference presentation certificate for Vision Transformer based precision agriculture research, evolved directly from the Sakura Science Ideathon pitch in Japan.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/peccii762.jpeg" data-cert-title="IEEE PECCII 2026: Paper ID 762 Certificate" data-cert-desc="Rice Nutrient Deficiency Detection Using Vision Transformer for Precision Agriculture | 17 to 18 June 2026">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 4: COMPAS 2025 688 -->
+              <article class="card aw" data-acc="gold" data-cat="research">
+                <div class="aw-ic"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">23 to 24 Oct 2025</span><span class="chip line">Paper ID: 688</span></div>
+                  <h3>IEEE COMPAS 2025: DeepFake CNN &amp; XceptionNet Pipeline</h3>
+                  <div class="aw-org">IEEE COMPAS • Islamic University, Kushtia</div>
+                  <p class="aw-d clamp">Conference presentation certificate for Enhancing DeepFake Classification Performance Using a CNN and XceptionNet-Based Pipeline.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/compas688.png" data-cert-pdf="assets/certificates/compas688.pdf" data-cert-title="IEEE COMPAS 2025: Paper ID 688 Certificate" data-cert-desc="Enhancing DeepFake Classification Performance Using a CNN and XceptionNet-Based Pipeline | 23 to 24 October 2025">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                    <a class="cert outline" href="assets/certificates/compas688.pdf" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-solid fa-file-pdf"></i> PDF
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 5: COMPAS 2025 396 -->
+              <article class="card aw xtra" data-acc="gold" data-cat="research">
+                <div class="aw-ic"><i class="fa-solid fa-waveform-lines fa-wave-square"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">23 to 24 Oct 2025</span><span class="chip line">Paper ID: 396</span></div>
+                  <h3>IEEE COMPAS 2025: Speech Emotion Recognition</h3>
+                  <div class="aw-org">IEEE COMPAS • Islamic University, Kushtia</div>
+                  <p class="aw-d clamp">Conference presentation certificate for Attention-Based Deep Learning for Scalable Speech Emotion Recognition with Synthetic Bone-Conducted Speech.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/compas396.jpeg" data-cert-title="IEEE COMPAS 2025: Paper ID 396 Certificate" data-cert-desc="Attention-Based Deep Learning for Scalable Speech Emotion Recognition | 23 to 24 October 2025">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 6: PECCII 2026 647 -->
+              <article class="card aw xtra" data-acc="gold" data-cat="research">
+                <div class="aw-ic"><i class="fa-solid fa-brain"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">17 to 18 Jun 2026</span><span class="chip line">Paper ID: 647</span></div>
+                  <h3>IEEE PECCII 2026: Early Stroke Abnormality Detection</h3>
+                  <div class="aw-org">IEEE PECCII • Coauthor Credential</div>
+                  <p class="aw-d clamp">Coauthor certificate for ResNeXt50-Guided Hybrid CNN–Transformer Framework for Early Stroke Abnormality Detection.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/peccii647.jpeg" data-cert-title="IEEE PECCII 2026: Paper ID 647 Certificate" data-cert-desc="ResNeXt50-Guided Hybrid CNN–Transformer Framework for Early Stroke Abnormality Detection | 17 to 18 June 2026">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 7: HackerRank SQL Intermediate -->
+              <article class="card aw xtra" data-acc="teal" data-cat="technical">
+                <div class="aw-ic"><i class="fa-solid fa-database"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">20 Aug 2026</span><span class="chip line">Technical</span></div>
+                  <h3>SQL (Intermediate): Certificate of Accomplishment</h3>
+                  <div class="aw-org">HackerRank</div>
+                  <p class="aw-d clamp">Verified intermediate SQL problem solving certification covering complex joins, aggregations, subqueries, and analytical queries.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/sql_intermediate.png" data-cert-pdf="assets/certificates/sql_intermediate.pdf" data-cert-title="HackerRank SQL (Intermediate)" data-cert-desc="Earned 20 August 2026 | Verified technical skill certification">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                    <a class="cert outline" href="assets/certificates/sql_intermediate.pdf" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-solid fa-file-pdf"></i> PDF
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 8: HackerRank SQL Basic -->
+              <article class="card aw xtra" data-acc="teal" data-cat="technical">
+                <div class="aw-ic"><i class="fa-solid fa-table"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">18 Sep 2024</span><span class="chip line">Technical</span></div>
+                  <h3>SQL (Basic): Certificate of Accomplishment</h3>
+                  <div class="aw-org">HackerRank</div>
+                  <p class="aw-d clamp">Verified certification demonstrating foundational SQL fluency and relational database querying proficiency.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/sql_basic.png" data-cert-pdf="assets/certificates/sql_basic.pdf" data-cert-title="HackerRank SQL (Basic)" data-cert-desc="Earned 18 September 2024 | Verified technical skill certification">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                    <a class="cert outline" href="assets/certificates/sql_basic.pdf" target="_blank" rel="noopener noreferrer">
+                      <i class="fa-solid fa-file-pdf"></i> PDF
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 9: Debate Champion -->
+              <article class="card aw xtra" data-acc="blue" data-cat="awards">
+                <div class="aw-ic"><i class="fa-solid fa-microphone-lines"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">2025</span><span class="chip line">Team Achievement</span></div>
+                  <h3>ICE Fiesta 2025: Debate Competition Champion</h3>
+                  <div class="aw-org">Dept. of ICE, PUST • Team Voice of Victory</div>
+                  <p class="aw-d clamp">First place championship recognition in the departmental debate competition during ICE Fiesta 2025.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/debate_champion.jpeg" data-cert-title="ICE Fiesta 2025: Debate Competition Champion" data-cert-desc="Team Voice of Victory | Dept. of ICE, PUST">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 10: Football Runner Up -->
+              <article class="card aw xtra" data-acc="emerald" data-cat="awards">
+                <div class="aw-ic"><i class="fa-solid fa-futbol"></i></div>
+                <div class="aw-body">
+                  <div class="chipwrap"><span class="chip">2025</span><span class="chip line">Sports Recognition</span></div>
+                  <h3>ICE Shortbar Football Tournament 2025: Runner Up</h3>
+                  <div class="aw-org">Dept. of ICE, PUST</div>
+                  <p class="aw-d clamp">Runner up finish in the interbatch departmental shortbar football tournament among running ICE batches.</p>
+                  <button type="button" class="aw-more">more</button>
+                  <div class="cert-row">
+                    <button type="button" class="cert" data-cert-img="assets/certificates/football_runnerup.jpeg" data-cert-title="ICE Shortbar Football Tournament 2025: Runner Up" data-cert-desc="Dept. of ICE, PUST">
+                      <i class="fa-solid fa-certificate"></i> Credentials
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+
+            <div class="more" id="certMoreWrap">
+              <button type="button" class="fbtn" id="certMoreBtn">See all 10 credentials</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 11: GALLERY MARQUEE -->
+      <section class="sec" id="gallery" data-acc="emerald">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-images"></i></span>
+              <div>
+                <div class="sec-eyebrow">Academic &amp; Exchange Gallery</div>
+                <h2>Japan Exchange &amp; Media Gallery</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="filters" id="galFilters" role="group" aria-label="Filter gallery photos">
+              <button type="button" class="fbtn active" data-gfilter="all">All Photos (22)</button>
+              <button type="button" class="fbtn" data-gfilter="labs">Japan Labs &amp; AI</button>
+              <button type="button" class="fbtn" data-gfilter="ideathon">Ideathon &amp; Group</button>
+              <button type="button" class="fbtn" data-gfilter="culture">Japan Culture &amp; Fuji</button>
+              <button type="button" class="fbtn" data-gfilter="press">National Press</button>
+            </div>
+
+            <div class="gal-slide" id="galSlide">
+              <div class="gal-track" id="galTrack"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 12: ACADEMIC REFERENCES -->
+      <section class="sec alt" id="references" data-acc="rose">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-user-tie"></i></span>
+              <div>
+                <div class="sec-eyebrow">Recommenders</div>
+                <h2>Academic References</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="grid rcol-2">
+              <article class="card ref acc-top" data-acc="rose">
+                <div class="ref-top">
+                  <div class="ref-av">SH</div>
+                  <div>
+                    <h3>Dr. Md. Sarwar Hosain</h3>
+                    <div class="ref-t">Research Supervisor • Faculty Member</div>
+                  </div>
+                </div>
+                <p class="ref-d">
+                  Department of Information and Communication Engineering (ICE),<br />
+                  Pabna University of Science and Technology (PUST), Pabna, Bangladesh.<br />
+                  Supervisor for Research Assistantship &amp; co-author on IEEE PECCII, IEEE COMPAS, and EESP 2026 (Japan) publications.
+                </p>
+                <div class="ref-f">
+                  <span class="muted" style="font-size:.8rem"><i class="fa-regular fa-envelope"></i> Contact email to be added</span>
+                  <span class="chip">Research Supervisor</span>
+                </div>
+              </article>
+
+              <article class="card ref acc-top placeholder-card" data-acc="indigo">
+                <div class="ref-top">
+                  <div class="ref-av"><i class="fa-solid fa-user-plus" style="font-size:1rem"></i></div>
+                  <div>
+                    <h3>Academic Reference (Available on Request)</h3>
+                    <div class="ref-t">Department of ICE, PUST</div>
+                  </div>
+                </div>
+                <p class="ref-d">
+                  Additional faculty or international academic recommender details (name, designation, official email, and profile photo) will be updated here soon.
+                </p>
+                <div class="ref-f">
+                  <a class="mail" href="#contact"><i class="fa-solid fa-paper-plane"></i> Request Reference Details</a>
+                  <span class="chip line">Academic Reference</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 13: CONTACT ME -->
+      <section class="sec" id="contact" data-acc="blue">
+        <div class="wrap">
+          <div class="sec-head" role="button" tabindex="0" aria-expanded="true">
+            <div class="sec-title">
+              <span class="sec-icon"><i class="fa-solid fa-paper-plane"></i></span>
+              <div>
+                <div class="sec-eyebrow">Get in Touch</div>
+                <h2>Contact Me</h2>
+              </div>
+            </div>
+            <button type="button" class="sec-toggle" aria-label="Collapse section"><i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+
+          <div class="sec-body">
+            <div class="card contact-card acc-top" data-acc="blue">
+              <p class="muted" style="font-size:.88rem">
+                Interested in graduate research opportunities (M.Sc. / MEXT), AI &amp; medical imaging collaborations, or discussing my datasets and publications? Feel free to reach out directly.
+              </p>
+
+              <form class="contact-form" id="contactForm" novalidate>
+                <div class="cf-grid">
+                  <div class="cf-row">
+                    <label for="cfName">Your Name</label>
+                    <input id="cfName" name="name" type="text" placeholder="Dr. / Prof. / Colleague Name" required />
+                  </div>
+                  <div class="cf-row">
+                    <label for="cfEmail">Your Email</label>
+                    <input id="cfEmail" name="email" type="email" placeholder="you@university.edu" required />
+                  </div>
+                </div>
+                <div class="cf-row">
+                  <label for="cfMessage">Message</label>
+                  <textarea id="cfMessage" name="message" rows="4" placeholder="Write your message, research inquiry, or collaboration note..." required></textarea>
+                </div>
+                <div class="cf-actions">
+                  <button type="submit" class="btn">
+                    <i class="fa-solid fa-paper-plane"></i> Send Message
+                  </button>
+                  <span id="cfStatus" class="cf-msg" hidden></span>
+                </div>
+              </form>
+
+              <div class="contact-direct">
+                <span><i class="fa-solid fa-envelope"></i> Personal: <a href="mailto:chandramanob442@gmail.com">chandramanob442@gmail.com</a></span>
+                <span><i class="fa-solid fa-building-columns"></i> Institutional: <a href="mailto:manob.210624@s.pust.ac.bd">manob.210624@s.pust.ac.bd</a></span>
+                <span><i class="fa-solid fa-phone"></i> Phone: <a href="tel:+8801936947007">+880 1936-947007</a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <b>Manob Chandra Chanda</b>
+        <span>B.Sc. in ICE, PUST • AI Researcher • Sakura Science Exchange Fellow (Japan)</span>
+      </div>
+      <div>&copy; 2026 Manob Chandra Chanda. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ================= FULLSCREEN LIGHTBOX & CREDENTIAL MODAL ================= -->
+  <div class="lb" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image and credential viewer">
+    <div class="lb-box">
+      <div class="lb-stage">
+        <span class="lb-count" id="lbCount" hidden>1 / 1</span>
+        <button type="button" class="lb-b lb-x" id="lbClose" aria-label="Close viewer"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" class="lb-b lb-p" id="lbPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <img id="lbImg" src="" alt="" />
+        <button type="button" class="lb-b lb-n" id="lbNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="lb-cap">
+        <div class="lb-cap-txt">
+          <h4 id="lbTitle"></h4>
+          <p id="lbDesc"></p>
+        </div>
+        <a id="lbPdfLink" class="cert" href="#" target="_blank" rel="noopener noreferrer" hidden>
+          <i class="fa-solid fa-file-pdf"></i> Open Full PDF
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
